@@ -2304,62 +2304,109 @@ footer {
     </div>
 
     <div class="booking-grid">
-      <!-- Контакты -->
-      <div>
-        <h3 style="font-family:'Cormorant Garamond',serif; font-size:32px; font-weight:300; margin-bottom:40px; color:var(--dark);">
-          <span data-ru="Контактная" data-en="Contact">Контактная</span><br>
-          <em data-ru="информация" data-en="information">информация</em>
-        </h3>
-        <div style="display:flex; flex-direction:column; gap:28px; margin-bottom:48px;">
-          <div class="contact-item">
-            <div class="contact-icon">📞</div>
-            <div>
-              <div class="contact-label" data-ru="Телефон" data-en="Phone">Телефон</div>
-              <a href="tel:+74012000000" class="contact-value">+7 (4012) 00-00-00</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">✉️</div>
-            <div>
-              <div class="contact-label" data-ru="Email" data-en="Email">Email</div>
-              <a href="mailto:hello@steindamm.ru" class="contact-value">hello@steindamm.ru</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">📍</div>
-            <div>
-              <div class="contact-label" data-ru="Адрес" data-en="Address">Адрес</div>
-              <span class="contact-value" data-ru="ул. Штайндамм, 99, Калининград" data-en="Steindamm St., 99, Kaliningrad">
-                ул. Штайндамм, 99, Калининград
-              </span>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">🕐</div>
-            <div>
-              <div class="contact-label" data-ru="Часы работы" data-en="Opening Hours">Часы работы</div>
-              <span class="contact-value" data-ru="Пн–Пт: 11:00–23:00" data-en="Mon–Fri: 11:00–23:00">Пн–Пт: 11:00–23:00</span><br>
-              <span class="contact-value" data-ru="Сб–Вс: 10:00–24:00" data-en="Sat–Sun: 10:00–24:00">Сб–Вс: 10:00–24:00</span>
-            </div>
-          </div>
-        </div>
-        <!-- Карта -->
-        <div style="width:100%; height:260px; overflow:hidden; position:relative;">
-          <img
-            src="https://maps.googleapis.com/maps/api/staticmap?center=54.7065,20.5116&zoom=15&size=600x260&maptype=roadmap&style=feature:all|element:geometry|color:0xe8e2d9&style=feature:road|element:geometry|color:0xc8bfb0&markers=color:0xb8955a|54.7065,20.5116&key=YOUR_API_KEY"
-            alt="Map"
-            style="width:100%; height:100%; object-fit:cover; filter:saturate(0.6);"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <div style="display:none; width:100%; height:100%; background:var(--light-gray); align-items:center; justify-content:center; flex-direction:column; gap:10px;">
-            <div style="font-size:32px;">📍</div>
-            <p style="font-size:12px; letter-spacing:2px; color:var(--warm-gray); text-transform:uppercase;" data-ru="ул. Штайндамм, 99" data-en="Steindamm St., 99">ул. Штайндамм, 99</p>
-            <a href="https://maps.google.com/?q=Kaliningrad" target="_blank"
-              style="font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px;"
-              data-ru="Открыть в картах" data-en="Open in Maps">Открыть в картах</a>
-          </div>
-        </div>
-      </div>
+     <!-- Контакты -->
+<div>
+  <h3 style="font-family:'Cormorant Garamond',serif; font-size:32px; font-weight:300; margin-bottom:40px; color:var(--dark);">
+    <span data-ru="Контактная" data-en="Contact">Контактная</span><br>
+    <em data-ru="информация" data-en="information">информация</em>
+  </h3>
+  <div style="display:flex; flex-direction:column; gap:28px; margin-bottom:48px;">
 
+    <!-- Телефон -->
+    <div class="contact-item">
+      <div class="contact-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+          stroke="var(--gold)" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="contact-label" data-ru="Телефон" data-en="Phone">Телефон</div>
+        <a href="tel:+74012000000" class="contact-value">+7 (4012) 00-00-00</a>
+      </div>
+    </div>
+
+    <!-- Email -->
+    <div class="contact-item">
+      <div class="contact-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+          stroke="var(--gold)" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <path d="M2 7l10 7 10-7"/>
+        </svg>
+      </div>
+      <div>
+        <div class="contact-label" data-ru="Email" data-en="Email">Email</div>
+        <a href="mailto:hello@steindamm.ru" class="contact-value">hello@steindamm.ru</a>
+      </div>
+    </div>
+
+    <!-- Адрес -->
+    <div class="contact-item">
+      <div class="contact-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+          stroke="var(--gold)" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2C8.7 2 6 4.7 6 8c0 5 6 14 6 14s6-9 6-14c0-3.3-2.7-6-6-6z"/>
+          <circle cx="12" cy="8" r="2"/>
+        </svg>
+      </div>
+      <div>
+        <div class="contact-label" data-ru="Адрес" data-en="Address">Адрес</div>
+        <span class="contact-value"
+          data-ru="ул. Штайндамм, 99, Калининград"
+          data-en="Steindamm St., 99, Kaliningrad">
+          ул. Штайндамм, 99, Калининград
+        </span>
+      </div>
+    </div>
+
+    <!-- Часы работы -->
+    <div class="contact-item">
+      <div class="contact-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+          stroke="var(--gold)" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"/>
+          <polyline points="12 7 12 12 16 14"/>
+        </svg>
+      </div>
+      <div>
+        <div class="contact-label" data-ru="Часы работы" data-en="Opening Hours">Часы работы</div>
+        <span class="contact-value" data-ru="Пн–Пт: 11:00–23:00" data-en="Mon–Fri: 11:00–23:00">Пн–Пт: 11:00–23:00</span><br>
+        <span class="contact-value" data-ru="Сб–Вс: 10:00–24:00" data-en="Sat–Sun: 10:00–24:00">Сб–Вс: 10:00–24:00</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Карта -->
+  <div style="width:100%; height:260px; overflow:hidden; position:relative;">
+    <img
+      src="https://maps.googleapis.com/maps/api/staticmap?center=54.7065,20.5116&zoom=15&size=600x260&maptype=roadmap&style=feature:all|element:geometry|color:0xe8e2d9&style=feature:road|element:geometry|color:0xc8bfb0&markers=color:0xb8955a|54.7065,20.5116&key=YOUR_API_KEY"
+      alt="Map"
+      style="width:100%; height:100%; object-fit:cover; filter:saturate(0.6);"
+      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+    <div style="display:none; width:100%; height:100%; background:var(--light-gray); align-items:center; justify-content:center; flex-direction:column; gap:10px;">
+
+      <!-- SVG вместо 📍 в заглушке карты -->
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+        stroke="var(--gold)" stroke-width="1.5"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2C8.7 2 6 4.7 6 8c0 5 6 14 6 14s6-9 6-14c0-3.3-2.7-6-6-6z"/>
+        <circle cx="12" cy="8" r="2"/>
+      </svg>
+
+      <p style="font-size:12px; letter-spacing:2px; color:var(--warm-gray); text-transform:uppercase;"
+        data-ru="ул. Штайндамм, 99" data-en="Steindamm St., 99">ул. Штайндамм, 99</p>
+      <a href="https://maps.google.com/?q=Kaliningrad" target="_blank"
+        style="font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px;"
+        data-ru="Открыть в картах" data-en="Open in Maps">Открыть в картах</a>
+    </div>
+  </div>
+</div>
       <!-- Форма -->
       <div class="booking-form-wrap">
         <h3 style="font-family:'Cormorant Garamond',serif; font-size:26px; font-weight:300; color:var(--cream); margin-bottom:28px;"
